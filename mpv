@@ -19,4 +19,4 @@
 #exec nv-sglrun /usr/local/bin/mpv "${@}" 
 
 # nv-sglrun new build
-exec ~/git/libc6-shim/bin/nv-sglrun /usr/local/bin/mpv "${@}" 
+exec "${HOME}/git/libc6-shim/bin/nv-sglrun" /usr/local/bin/mpv "${@}" 
