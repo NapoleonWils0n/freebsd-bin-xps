@@ -15,8 +15,5 @@
 # run the wrapper-freebsd script
 #===============================================================================
 
-# nv-sglrun package
-#exec nv-sglrun /usr/local/bin/mpv "${@}" 
-
-# nv-sglrun new build
-exec "${HOME}/git/libc6-shim/bin/nv-sglrun" /usr/local/bin/mpv "${@}" 
+# mpv run with nv-sglrun
+exec nv-sglrun /usr/local/bin/mpv "${@}" 

@@ -1,0 +1,11 @@
+#!/bin/sh
+
+#===============================================================================
+# nv-sglrun local build from git
+# mkdir -p ~/git/build/
+# cd ~/git/build/
+# git clone https://github.com/shkhln/libc6-shim.git
+#===============================================================================
+
+exec "${HOME}/git/build/libc6-shim/bin/nv-sglrun" "${@}" 
+
