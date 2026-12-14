@@ -5,6 +5,8 @@
 # mkdir -p ~/git/build/
 # cd ~/git/build/
 # git clone https://github.com/shkhln/libc6-shim.git
+# cd libc6-shim
+# make
 #===============================================================================
 
 exec "${HOME}/git/build/libc6-shim/bin/nv-sglrun" "${@}" 
